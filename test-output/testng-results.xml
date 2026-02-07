@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-31T13:00:22 IST" name="Default suite" finished-at="2026-01-31T13:00:56 IST" duration-ms="34018">
+    <groups>
+    </groups>
+    <test started-at="2026-01-31T13:00:22 IST" name="Default test" finished-at="2026-01-31T13:00:56 IST" duration-ms="34018">
+      <class name="com.coforge.testng.Testng">
+        <test-method signature="Chrometest()[pri:0, instance:com.coforge.testng.Testng@51399530]" started-at="2026-01-31T13:00:23 IST" name="Chrometest" finished-at="2026-01-31T13:00:29 IST" duration-ms="6850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Chrometest -->
+        <test-method signature="EdgeTest()[pri:0, instance:com.coforge.testng.Testng@51399530]" started-at="2026-01-31T13:00:29 IST" name="EdgeTest" finished-at="2026-01-31T13:00:40 IST" duration-ms="10693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EdgeTest -->
+        <test-method signature="Firefoxtest()[pri:0, instance:com.coforge.testng.Testng@51399530]" started-at="2026-01-31T13:00:40 IST" name="Firefoxtest" finished-at="2026-01-31T13:00:56 IST" duration-ms="16397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Firefoxtest -->
+      </class> <!-- com.coforge.testng.Testng -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
